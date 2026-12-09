@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="nu_navy">#0B2A6B</color>
+    <color name="nu_blue">#3B71CA</color>
+    <color name="nu_gray">#9E9E9E</color>
+    <color name="text_gray">#757575</color>
+    <color name="nu_text_dark">#1A2B5C</color>
+    <color name="nu_white">#FFFFFF</color>
+    <color name="input_bg">#F0F4F8</color>
+    <color name="input_stroke">#D4DFE8</color>
+</resources>
